@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# 虚拟环境
+.venv/
+venv/
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# 日志
+*.log
+
+# 私人数据
+finance_data.json
+finance_data_backup.json
+finance_data_v3.json
+age_data.json
+zodiac_age_data.json
+
+# IDE
+.idea/
+.vscode/
